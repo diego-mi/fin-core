@@ -1,0 +1,1 @@
+{"version":3,"file":"CreateTransactionTypeDto.dto.d.ts","sourceRoot":"","sources":["../../src/dto/CreateTransactionTypeDto.dto.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,wBAAwB,GAAG;IACrC,IAAI,CAAC,EAAE,MAAM,CAAC;IACd,WAAW,CAAC,EAAE,MAAM,CAAC;IACrB,KAAK,CAAC,EAAE,MAAM,CAAC;IACf,IAAI,CAAC,EAAE,MAAM,CAAC;CACf,CAAC"}

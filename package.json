@@ -1,0 +1,66 @@
+{
+  "name": "fin-core",
+  "version": "1.0.0",
+  "description": "Core gerado automaticamente a partir do Swagger/OpenAPI, contendo DTOs, Schemas, APIs e Services para uso em aplicativos React/Next.",
+  "keywords": [
+    "swagger",
+    "openapi",
+    "codegen",
+    "typescript",
+    "sdk",
+    "core",
+    "zod"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./schemas": {
+      "import": "./dist/schemas/index.js",
+      "types": "./dist/schemas/index.d.ts"
+    },
+    "./dto": {
+      "import": "./dist/dto/index.js",
+      "types": "./dist/dto/index.d.ts"
+    },
+    "./api": {
+      "import": "./dist/api/index.js",
+      "types": "./dist/api/index.d.ts"
+    },
+    "./services": {
+      "import": "./dist/services/index.js",
+      "types": "./dist/services/index.d.ts"
+    },
+    "./http": {
+      "import": "./dist/http/HttpClient.js",
+      "types": "./dist/http/HttpClient.d.ts"
+    }
+  },
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist', {recursive: true, force: true})\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "generate": "node scripts/generator/generate-all.mjs",
+    "test": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+  

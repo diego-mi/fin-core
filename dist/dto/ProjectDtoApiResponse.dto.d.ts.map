@@ -1,0 +1,1 @@
+{"version":3,"file":"ProjectDtoApiResponse.dto.d.ts","sourceRoot":"","sources":["../../src/dto/ProjectDtoApiResponse.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,kBAAkB,CAAC;AAEnD,MAAM,MAAM,qBAAqB,GAAG;IAClC,OAAO,CAAC,EAAE,OAAO,CAAC;IAClB,IAAI,CAAC,EAAE,UAAU,CAAC;IAClB,aAAa,CAAC,EAAE,GAAG,CAAC;CACrB,CAAC"}

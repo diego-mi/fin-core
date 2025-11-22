@@ -1,0 +1,55 @@
+import { z } from "zod";
+export declare const UpdateTransactionResultSchema: z.ZodObject<{
+    id: z.ZodOptional<z.ZodString>;
+    amount: z.ZodOptional<z.ZodNumber>;
+    currency: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    date: z.ZodOptional<z.ZodString>;
+    description: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    categoryId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    categoryName: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    transactionTypeId: z.ZodOptional<z.ZodString>;
+    transactionTypeName: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    bankAccountId: z.ZodOptional<z.ZodString>;
+    bankAccountName: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    projectId: z.ZodOptional<z.ZodString>;
+    status: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    isActive: z.ZodOptional<z.ZodBoolean>;
+    createdAt: z.ZodOptional<z.ZodString>;
+    updatedAt: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+}, "strip", z.ZodTypeAny, {
+    status?: string | null | undefined;
+    categoryId?: string | null | undefined;
+    createdAt?: string | undefined;
+    amount?: number | undefined;
+    description?: string | null | undefined;
+    currency?: string | null | undefined;
+    id?: string | undefined;
+    projectId?: string | undefined;
+    isActive?: boolean | undefined;
+    updatedAt?: string | null | undefined;
+    date?: string | undefined;
+    transactionTypeId?: string | undefined;
+    transactionTypeName?: string | null | undefined;
+    categoryName?: string | null | undefined;
+    bankAccountId?: string | undefined;
+    bankAccountName?: string | null | undefined;
+}, {
+    status?: string | null | undefined;
+    categoryId?: string | null | undefined;
+    createdAt?: string | undefined;
+    amount?: number | undefined;
+    description?: string | null | undefined;
+    currency?: string | null | undefined;
+    id?: string | undefined;
+    projectId?: string | undefined;
+    isActive?: boolean | undefined;
+    updatedAt?: string | null | undefined;
+    date?: string | undefined;
+    transactionTypeId?: string | undefined;
+    transactionTypeName?: string | null | undefined;
+    categoryName?: string | null | undefined;
+    bankAccountId?: string | undefined;
+    bankAccountName?: string | null | undefined;
+}>;
+export type UpdateTransactionResult = z.infer<typeof UpdateTransactionResultSchema>;
+//# sourceMappingURL=UpdateTransactionResult.schema.d.ts.map

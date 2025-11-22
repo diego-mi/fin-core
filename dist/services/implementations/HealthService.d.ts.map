@@ -1,0 +1,1 @@
+{"version":3,"file":"HealthService.d.ts","sourceRoot":"","sources":["../../../src/services/implementations/HealthService.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,8BAA8B,CAAC;AACnE,OAAO,EAAE,SAAS,EAAE,MAAM,qBAAqB,CAAC;AAEhD,qBAAa,aAAc,YAAW,cAAc;IACtC,OAAO,CAAC,GAAG;gBAAH,GAAG,EAAE,SAAS;IAE5B,eAAe;CAItB"}

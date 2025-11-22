@@ -1,0 +1,103 @@
+import { z } from "zod";
+export declare const GetMandatoryRecurringTransactionsResultSchema: z.ZodObject<{
+    projectId: z.ZodOptional<z.ZodString>;
+    transactions: z.ZodOptional<z.ZodNullable<z.ZodArray<z.ZodObject<{
+        id: z.ZodOptional<z.ZodString>;
+        description: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        amount: z.ZodOptional<z.ZodNumber>;
+        currency: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        projectId: z.ZodOptional<z.ZodString>;
+        transactionTypeId: z.ZodOptional<z.ZodString>;
+        bankAccountId: z.ZodOptional<z.ZodString>;
+        categoryId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        frequency: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        startDate: z.ZodOptional<z.ZodString>;
+        endDate: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        nextOccurrenceDate: z.ZodOptional<z.ZodString>;
+        isMandatory: z.ZodOptional<z.ZodBoolean>;
+        mandatoryReason: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        isActive: z.ZodOptional<z.ZodBoolean>;
+        createdAt: z.ZodOptional<z.ZodString>;
+        updatedAt: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    }, "strip", z.ZodTypeAny, {
+        categoryId?: string | null | undefined;
+        createdAt?: string | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        currency?: string | null | undefined;
+        id?: string | undefined;
+        projectId?: string | undefined;
+        isActive?: boolean | undefined;
+        updatedAt?: string | null | undefined;
+        startDate?: string | undefined;
+        endDate?: string | null | undefined;
+        transactionTypeId?: string | undefined;
+        bankAccountId?: string | undefined;
+        frequency?: string | null | undefined;
+        nextOccurrenceDate?: string | undefined;
+        isMandatory?: boolean | undefined;
+        mandatoryReason?: string | null | undefined;
+    }, {
+        categoryId?: string | null | undefined;
+        createdAt?: string | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        currency?: string | null | undefined;
+        id?: string | undefined;
+        projectId?: string | undefined;
+        isActive?: boolean | undefined;
+        updatedAt?: string | null | undefined;
+        startDate?: string | undefined;
+        endDate?: string | null | undefined;
+        transactionTypeId?: string | undefined;
+        bankAccountId?: string | undefined;
+        frequency?: string | null | undefined;
+        nextOccurrenceDate?: string | undefined;
+        isMandatory?: boolean | undefined;
+        mandatoryReason?: string | null | undefined;
+    }>, "many">>>;
+}, "strip", z.ZodTypeAny, {
+    projectId?: string | undefined;
+    transactions?: {
+        categoryId?: string | null | undefined;
+        createdAt?: string | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        currency?: string | null | undefined;
+        id?: string | undefined;
+        projectId?: string | undefined;
+        isActive?: boolean | undefined;
+        updatedAt?: string | null | undefined;
+        startDate?: string | undefined;
+        endDate?: string | null | undefined;
+        transactionTypeId?: string | undefined;
+        bankAccountId?: string | undefined;
+        frequency?: string | null | undefined;
+        nextOccurrenceDate?: string | undefined;
+        isMandatory?: boolean | undefined;
+        mandatoryReason?: string | null | undefined;
+    }[] | null | undefined;
+}, {
+    projectId?: string | undefined;
+    transactions?: {
+        categoryId?: string | null | undefined;
+        createdAt?: string | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        currency?: string | null | undefined;
+        id?: string | undefined;
+        projectId?: string | undefined;
+        isActive?: boolean | undefined;
+        updatedAt?: string | null | undefined;
+        startDate?: string | undefined;
+        endDate?: string | null | undefined;
+        transactionTypeId?: string | undefined;
+        bankAccountId?: string | undefined;
+        frequency?: string | null | undefined;
+        nextOccurrenceDate?: string | undefined;
+        isMandatory?: boolean | undefined;
+        mandatoryReason?: string | null | undefined;
+    }[] | null | undefined;
+}>;
+export type GetMandatoryRecurringTransactionsResult = z.infer<typeof GetMandatoryRecurringTransactionsResultSchema>;
+//# sourceMappingURL=GetMandatoryRecurringTransactionsResult.schema.d.ts.map

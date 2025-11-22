@@ -1,0 +1,1 @@
+{"version":3,"file":"UpdatePermissionDto.dto.d.ts","sourceRoot":"","sources":["../../src/dto/UpdatePermissionDto.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,WAAW,EAAE,MAAM,mBAAmB,CAAC;AAErD,MAAM,MAAM,mBAAmB,GAAG;IAChC,IAAI,CAAC,EAAE,WAAW,CAAC;CACpB,CAAC"}

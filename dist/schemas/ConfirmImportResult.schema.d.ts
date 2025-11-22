@@ -1,0 +1,103 @@
+import { z } from "zod";
+export declare const ConfirmImportResultSchema: z.ZodObject<{
+    importAttemptId: z.ZodOptional<z.ZodString>;
+    status: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    message: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    importedCount: z.ZodOptional<z.ZodNumber>;
+    rejectedCount: z.ZodOptional<z.ZodNumber>;
+    errorsCount: z.ZodOptional<z.ZodNumber>;
+    transactions: z.ZodOptional<z.ZodNullable<z.ZodArray<z.ZodObject<{
+        id: z.ZodOptional<z.ZodString>;
+        description: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        amount: z.ZodOptional<z.ZodNumber>;
+        date: z.ZodOptional<z.ZodString>;
+        rawDescription: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        rawAmount: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        rawDate: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        status: z.ZodOptional<z.ZodObject<{}, "strip", z.ZodTypeAny, {}, {}>>;
+        transactionTypeId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        transactionTypeName: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        categoryId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        categoryName: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+        isDuplicate: z.ZodOptional<z.ZodBoolean>;
+        duplicateTransactionId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    }, "strip", z.ZodTypeAny, {
+        status?: {} | undefined;
+        categoryId?: string | null | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        id?: string | undefined;
+        date?: string | undefined;
+        rawDescription?: string | null | undefined;
+        rawAmount?: string | null | undefined;
+        rawDate?: string | null | undefined;
+        transactionTypeId?: string | null | undefined;
+        transactionTypeName?: string | null | undefined;
+        categoryName?: string | null | undefined;
+        isDuplicate?: boolean | undefined;
+        duplicateTransactionId?: string | null | undefined;
+    }, {
+        status?: {} | undefined;
+        categoryId?: string | null | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        id?: string | undefined;
+        date?: string | undefined;
+        rawDescription?: string | null | undefined;
+        rawAmount?: string | null | undefined;
+        rawDate?: string | null | undefined;
+        transactionTypeId?: string | null | undefined;
+        transactionTypeName?: string | null | undefined;
+        categoryName?: string | null | undefined;
+        isDuplicate?: boolean | undefined;
+        duplicateTransactionId?: string | null | undefined;
+    }>, "many">>>;
+}, "strip", z.ZodTypeAny, {
+    message?: string | null | undefined;
+    status?: string | null | undefined;
+    importAttemptId?: string | undefined;
+    importedCount?: number | undefined;
+    rejectedCount?: number | undefined;
+    errorsCount?: number | undefined;
+    transactions?: {
+        status?: {} | undefined;
+        categoryId?: string | null | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        id?: string | undefined;
+        date?: string | undefined;
+        rawDescription?: string | null | undefined;
+        rawAmount?: string | null | undefined;
+        rawDate?: string | null | undefined;
+        transactionTypeId?: string | null | undefined;
+        transactionTypeName?: string | null | undefined;
+        categoryName?: string | null | undefined;
+        isDuplicate?: boolean | undefined;
+        duplicateTransactionId?: string | null | undefined;
+    }[] | null | undefined;
+}, {
+    message?: string | null | undefined;
+    status?: string | null | undefined;
+    importAttemptId?: string | undefined;
+    importedCount?: number | undefined;
+    rejectedCount?: number | undefined;
+    errorsCount?: number | undefined;
+    transactions?: {
+        status?: {} | undefined;
+        categoryId?: string | null | undefined;
+        amount?: number | undefined;
+        description?: string | null | undefined;
+        id?: string | undefined;
+        date?: string | undefined;
+        rawDescription?: string | null | undefined;
+        rawAmount?: string | null | undefined;
+        rawDate?: string | null | undefined;
+        transactionTypeId?: string | null | undefined;
+        transactionTypeName?: string | null | undefined;
+        categoryName?: string | null | undefined;
+        isDuplicate?: boolean | undefined;
+        duplicateTransactionId?: string | null | undefined;
+    }[] | null | undefined;
+}>;
+export type ConfirmImportResult = z.infer<typeof ConfirmImportResultSchema>;
+//# sourceMappingURL=ConfirmImportResult.schema.d.ts.map

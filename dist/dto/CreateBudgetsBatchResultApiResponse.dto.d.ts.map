@@ -1,0 +1,1 @@
+{"version":3,"file":"CreateBudgetsBatchResultApiResponse.dto.d.ts","sourceRoot":"","sources":["../../src/dto/CreateBudgetsBatchResultApiResponse.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,wBAAwB,EAAE,MAAM,gCAAgC,CAAC;AAE/E,MAAM,MAAM,mCAAmC,GAAG;IAChD,OAAO,CAAC,EAAE,OAAO,CAAC;IAClB,IAAI,CAAC,EAAE,wBAAwB,CAAC;IAChC,aAAa,CAAC,EAAE,GAAG,CAAC;CACrB,CAAC"}

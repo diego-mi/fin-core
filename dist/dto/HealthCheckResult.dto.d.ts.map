@@ -1,0 +1,1 @@
+{"version":3,"file":"HealthCheckResult.dto.d.ts","sourceRoot":"","sources":["../../src/dto/HealthCheckResult.dto.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,iBAAiB,GAAG;IAC9B,MAAM,CAAC,EAAE,MAAM,CAAC;IAChB,SAAS,CAAC,EAAE,MAAM,CAAC;IACnB,YAAY,CAAC,EAAE,EAEhB,CAAC;CACD,CAAC"}

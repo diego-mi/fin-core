@@ -1,0 +1,1 @@
+{"version":3,"file":"GetInstallmentsResult.dto.d.ts","sourceRoot":"","sources":["../../src/dto/GetInstallmentsResult.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,6BAA6B,EAAE,MAAM,qCAAqC,CAAC;AAEzF,MAAM,MAAM,qBAAqB,GAAG;IAClC,iBAAiB,CAAC,EAAE,MAAM,CAAC;IAC3B,YAAY,CAAC,EAAE,6BAA6B,EAAE,CAAC;CAChD,CAAC"}

@@ -1,0 +1,55 @@
+import { z } from "zod";
+export declare const InstallmentPlanListItemDtoSchema: z.ZodObject<{
+    id: z.ZodOptional<z.ZodString>;
+    transactionId: z.ZodOptional<z.ZodString>;
+    totalAmount: z.ZodOptional<z.ZodNumber>;
+    currency: z.ZodOptional<z.ZodObject<{}, "strip", z.ZodTypeAny, {}, {}>>;
+    interestRate: z.ZodOptional<z.ZodNumber>;
+    interestRateType: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    installmentCount: z.ZodOptional<z.ZodNumber>;
+    calculationMethod: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+    startDate: z.ZodOptional<z.ZodString>;
+    gracePeriod: z.ZodOptional<z.ZodNullable<z.ZodNumber>>;
+    isActive: z.ZodOptional<z.ZodBoolean>;
+    createdAt: z.ZodOptional<z.ZodString>;
+    paidInstallmentsCount: z.ZodOptional<z.ZodNumber>;
+    pendingInstallmentsCount: z.ZodOptional<z.ZodNumber>;
+    totalPaid: z.ZodOptional<z.ZodNumber>;
+    remainingAmount: z.ZodOptional<z.ZodNumber>;
+}, "strip", z.ZodTypeAny, {
+    createdAt?: string | undefined;
+    transactionId?: string | undefined;
+    currency?: {} | undefined;
+    id?: string | undefined;
+    isActive?: boolean | undefined;
+    startDate?: string | undefined;
+    totalAmount?: number | undefined;
+    interestRate?: number | undefined;
+    interestRateType?: string | null | undefined;
+    installmentCount?: number | undefined;
+    calculationMethod?: string | null | undefined;
+    gracePeriod?: number | null | undefined;
+    paidInstallmentsCount?: number | undefined;
+    pendingInstallmentsCount?: number | undefined;
+    totalPaid?: number | undefined;
+    remainingAmount?: number | undefined;
+}, {
+    createdAt?: string | undefined;
+    transactionId?: string | undefined;
+    currency?: {} | undefined;
+    id?: string | undefined;
+    isActive?: boolean | undefined;
+    startDate?: string | undefined;
+    totalAmount?: number | undefined;
+    interestRate?: number | undefined;
+    interestRateType?: string | null | undefined;
+    installmentCount?: number | undefined;
+    calculationMethod?: string | null | undefined;
+    gracePeriod?: number | null | undefined;
+    paidInstallmentsCount?: number | undefined;
+    pendingInstallmentsCount?: number | undefined;
+    totalPaid?: number | undefined;
+    remainingAmount?: number | undefined;
+}>;
+export type InstallmentPlanListItemDto = z.infer<typeof InstallmentPlanListItemDtoSchema>;
+//# sourceMappingURL=InstallmentPlanListItemDto.schema.d.ts.map

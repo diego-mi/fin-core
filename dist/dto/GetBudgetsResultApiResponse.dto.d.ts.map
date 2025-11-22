@@ -1,0 +1,1 @@
+{"version":3,"file":"GetBudgetsResultApiResponse.dto.d.ts","sourceRoot":"","sources":["../../src/dto/GetBudgetsResultApiResponse.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,wBAAwB,CAAC;AAE/D,MAAM,MAAM,2BAA2B,GAAG;IACxC,OAAO,CAAC,EAAE,OAAO,CAAC;IAClB,IAAI,CAAC,EAAE,gBAAgB,CAAC;IACxB,aAAa,CAAC,EAAE,GAAG,CAAC;CACrB,CAAC"}

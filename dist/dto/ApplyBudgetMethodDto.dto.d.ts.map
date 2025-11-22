@@ -1,0 +1,1 @@
+{"version":3,"file":"ApplyBudgetMethodDto.dto.d.ts","sourceRoot":"","sources":["../../src/dto/ApplyBudgetMethodDto.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,uBAAuB,EAAE,MAAM,+BAA+B,CAAC;AAE7E,MAAM,MAAM,oBAAoB,GAAG;IACjC,MAAM,CAAC,EAAE,uBAAuB,CAAC;IACjC,aAAa,CAAC,EAAE,MAAM,CAAC;IACvB,gBAAgB,CAAC,EAAE,MAAM,CAAC;IAC1B,aAAa,CAAC,EAAE,MAAM,CAAC;CACxB,CAAC"}

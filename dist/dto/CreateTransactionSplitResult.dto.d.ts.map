@@ -1,0 +1,1 @@
+{"version":3,"file":"CreateTransactionSplitResult.dto.d.ts","sourceRoot":"","sources":["../../src/dto/CreateTransactionSplitResult.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,0BAA0B,EAAE,MAAM,kCAAkC,CAAC;AAEnF,MAAM,MAAM,4BAA4B,GAAG;IACzC,aAAa,CAAC,EAAE,MAAM,CAAC;IACvB,MAAM,CAAC,EAAE,0BAA0B,EAAE,CAAC;CACvC,CAAC"}

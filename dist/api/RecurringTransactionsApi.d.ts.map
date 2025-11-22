@@ -1,0 +1,1 @@
+{"version":3,"file":"RecurringTransactionsApi.d.ts","sourceRoot":"","sources":["../../src/api/RecurringTransactionsApi.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,oBAAoB,CAAC;AAErD,qBAAa,wBAAwB;IACvB,OAAO,CAAC,IAAI;gBAAJ,IAAI,EAAE,UAAU;IAE9B,mCAAmC,CAAC,EAAE,EAAE,MAAM,EAAE,IAAI,EAAE,GAAG;IAKzD,wCAAwC;CAK/C"}

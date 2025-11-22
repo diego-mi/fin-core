@@ -1,0 +1,1 @@
+{"version":3,"file":"UpdateBudgetsBatchResult.dto.d.ts","sourceRoot":"","sources":["../../src/dto/UpdateBudgetsBatchResult.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,sBAAsB,EAAE,MAAM,8BAA8B,CAAC;AAE3E,MAAM,MAAM,wBAAwB,GAAG;IACrC,YAAY,CAAC,EAAE,MAAM,CAAC;IACtB,cAAc,CAAC,EAAE,sBAAsB,EAAE,CAAC;CAC3C,CAAC"}

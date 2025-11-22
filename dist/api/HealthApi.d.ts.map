@@ -1,0 +1,1 @@
+{"version":3,"file":"HealthApi.d.ts","sourceRoot":"","sources":["../../src/api/HealthApi.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,oBAAoB,CAAC;AAErD,qBAAa,SAAS;IACR,OAAO,CAAC,IAAI;gBAAJ,IAAI,EAAE,UAAU;IAE9B,eAAe;CAKtB"}

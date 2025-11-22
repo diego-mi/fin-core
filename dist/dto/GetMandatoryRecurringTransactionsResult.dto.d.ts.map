@@ -1,0 +1,1 @@
+{"version":3,"file":"GetMandatoryRecurringTransactionsResult.dto.d.ts","sourceRoot":"","sources":["../../src/dto/GetMandatoryRecurringTransactionsResult.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,uBAAuB,EAAE,MAAM,+BAA+B,CAAC;AAE7E,MAAM,MAAM,uCAAuC,GAAG;IACpD,SAAS,CAAC,EAAE,MAAM,CAAC;IACnB,YAAY,CAAC,EAAE,uBAAuB,EAAE,CAAC;CAC1C,CAAC"}

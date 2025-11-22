@@ -1,0 +1,31 @@
+import { HttpClient, TokenProvider } from "./HttpClient";
+import { ApiService } from "../services/implementations/ApiService";
+import { AuthService } from "../services/implementations/AuthService";
+import { BankAccountsService } from "../services/implementations/BankAccountsService";
+import { BudgetsService } from "../services/implementations/BudgetsService";
+import { CategoriesService } from "../services/implementations/CategoriesService";
+import { HealthService } from "../services/implementations/HealthService";
+import { ImportsService } from "../services/implementations/ImportsService";
+import { InstallmentsService } from "../services/implementations/InstallmentsService";
+import { ProjectsService } from "../services/implementations/ProjectsService";
+import { ProjectUsersService } from "../services/implementations/ProjectUsersService";
+import { RecurringTransactionsService } from "../services/implementations/RecurringTransactionsService";
+import { TransactionsService } from "../services/implementations/TransactionsService";
+import { TransactionTypesService } from "../services/implementations/TransactionTypesService";
+export declare function createApiClients(baseUrl: string, tokenProvider?: TokenProvider): {
+    http: HttpClient;
+    ApiService: ApiService;
+    AuthService: AuthService;
+    BankAccountsService: BankAccountsService;
+    BudgetsService: BudgetsService;
+    CategoriesService: CategoriesService;
+    HealthService: HealthService;
+    ImportsService: ImportsService;
+    InstallmentsService: InstallmentsService;
+    ProjectsService: ProjectsService;
+    ProjectUsersService: ProjectUsersService;
+    RecurringTransactionsService: RecurringTransactionsService;
+    TransactionsService: TransactionsService;
+    TransactionTypesService: TransactionTypesService;
+};
+//# sourceMappingURL=createApiClients.d.ts.map

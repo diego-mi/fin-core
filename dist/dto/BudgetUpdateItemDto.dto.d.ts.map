@@ -1,0 +1,1 @@
+{"version":3,"file":"BudgetUpdateItemDto.dto.d.ts","sourceRoot":"","sources":["../../src/dto/BudgetUpdateItemDto.dto.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,mBAAmB,GAAG;IAChC,QAAQ,CAAC,EAAE,MAAM,CAAC;IAClB,MAAM,CAAC,EAAE,MAAM,CAAC;IAChB,QAAQ,CAAC,EAAE,MAAM,CAAC;CACnB,CAAC"}

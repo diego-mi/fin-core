@@ -1,0 +1,1 @@
+{"version":3,"file":"UpdateBankAccountResultApiResponse.dto.d.ts","sourceRoot":"","sources":["../../src/dto/UpdateBankAccountResultApiResponse.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,uBAAuB,EAAE,MAAM,+BAA+B,CAAC;AAE7E,MAAM,MAAM,kCAAkC,GAAG;IAC/C,OAAO,CAAC,EAAE,OAAO,CAAC;IAClB,IAAI,CAAC,EAAE,uBAAuB,CAAC;IAC/B,aAAa,CAAC,EAAE,GAAG,CAAC;CACrB,CAAC"}

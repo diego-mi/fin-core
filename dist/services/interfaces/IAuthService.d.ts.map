@@ -1,0 +1,1 @@
+{"version":3,"file":"IAuthService.d.ts","sourceRoot":"","sources":["../../../src/services/interfaces/IAuthService.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,YAAY;IAC3B,uBAAuB,CAAC,GAAG,EAAE,GAAG,GAAG,OAAO,CAAC,GAAG,CAAC,CAAC;IAChD,oBAAoB,CAAC,GAAG,EAAE,GAAG,GAAG,OAAO,CAAC,GAAG,CAAC,CAAC;IAC7C,gBAAgB,IAAI,OAAO,CAAC,GAAG,CAAC,CAAC;CAClC"}

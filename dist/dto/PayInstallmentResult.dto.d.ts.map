@@ -1,0 +1,1 @@
+{"version":3,"file":"PayInstallmentResult.dto.d.ts","sourceRoot":"","sources":["../../src/dto/PayInstallmentResult.dto.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,oBAAoB,GAAG;IACjC,aAAa,CAAC,EAAE,MAAM,CAAC;IACvB,MAAM,CAAC,EAAE,MAAM,CAAC;IAChB,UAAU,CAAC,EAAE,MAAM,CAAC;IACpB,MAAM,CAAC,EAAE,MAAM,CAAC;CACjB,CAAC"}

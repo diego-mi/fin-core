@@ -1,0 +1,1 @@
+{"version":3,"file":"ObjectApiResponse.dto.d.ts","sourceRoot":"","sources":["../../src/dto/ObjectApiResponse.dto.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,iBAAiB,GAAG;IAC9B,OAAO,CAAC,EAAE,OAAO,CAAC;IAClB,IAAI,CAAC,EAAE,GAAG,CAAC;IACX,aAAa,CAAC,EAAE,GAAG,CAAC;CACrB,CAAC"}

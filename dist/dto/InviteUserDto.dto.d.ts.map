@@ -1,0 +1,1 @@
+{"version":3,"file":"InviteUserDto.dto.d.ts","sourceRoot":"","sources":["../../src/dto/InviteUserDto.dto.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,WAAW,EAAE,MAAM,mBAAmB,CAAC;AAErD,MAAM,MAAM,aAAa,GAAG;IAC1B,SAAS,CAAC,EAAE,MAAM,CAAC;IACnB,IAAI,CAAC,EAAE,WAAW,CAAC;CACpB,CAAC"}
